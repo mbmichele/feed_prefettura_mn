@@ -6,11 +6,18 @@
     <description>Feed RSS non ufficiale, generato automaticamente, delle notizie e dei comunicati stampa pubblicati sul sito della Prefettura di Mantova. Non è un servizio ufficiale della Prefettura.</description>
     <language>it-IT</language>
     <atom:link href="https://mbmichele.github.io/feed_prefettura_mn/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 11:01:58 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:02:00 +0100</lastBuildDate>
     <item>
       <title>Festività natalizie e per i festeggiamenti di fine anno 2026</title>
       <link>https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/festivita-natalizie-e-i-festeggiamenti-fine-anno-2026</link>
       <guid isPermaLink="true">https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/festivita-natalizie-e-i-festeggiamenti-fine-anno-2026</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0100</pubDate>
+      <description>Festività natalizie e per i festeggiamenti di fine anno 2026: esaminati in Prefettura i profili di sicurezza Implementazione dei dispositivi di prevenzione e controllo in vista delle imminenti festività natalizie, analisi delle iniziative programmate per i festeggiamenti di fine anno 2026 nel Comune capoluogo di Mantova e predisposizione delle correlate misure di sicurezza. Questi gli argomenti all’ordine del giorno della riunione odierna del Comitato Provinciale per l'Ordine e la Sicurezza Pubblica, presieduto dal Prefetto della provincia di Mantova Roberto Bolognesi.</description>
+    </item>
+    <item>
+      <title>FESTIVITÀ NATALIZIE E CAPODANNO 2026</title>
+      <link>https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/festivita-natalizie-e-capodanno-2026</link>
+      <guid isPermaLink="true">https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/festivita-natalizie-e-capodanno-2026</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0100</pubDate>
       <description>Festività natalizie e per i festeggiamenti di fine anno 2026: esaminati in Prefettura i profili di sicurezza Implementazione dei dispositivi di prevenzione e controllo in vista delle imminenti festività natalizie, analisi delle iniziative programmate per i festeggiamenti di fine anno 2026 nel Comune capoluogo di Mantova e predisposizione delle correlate misure di sicurezza. Questi gli argomenti all’ordine del giorno della riunione odierna del Comitato Provinciale per l'Ordine e la Sicurezza Pubblica, presieduto dal Prefetto della provincia di Mantova Roberto Bolognesi.</description>
     </item>
