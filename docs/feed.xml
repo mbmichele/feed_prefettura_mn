@@ -6,13 +6,20 @@
     <description>Feed RSS non ufficiale, generato automaticamente, delle notizie e dei comunicati stampa pubblicati sul sito della Prefettura di Mantova. Non è un servizio ufficiale della Prefettura.</description>
     <language>it-IT</language>
     <atom:link href="https://mbmichele.github.io/feed_prefettura_mn/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 10:02:05 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:02:36 +0100</lastBuildDate>
     <item>
       <title>Chiusura al pubblico dell'ufficio legalizzazioni il 7 dicembre 2026</title>
       <link>https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/chiusura-pubblico-dellufficio-legalizzazioni-7-dicembre-2026</link>
       <guid isPermaLink="true">https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/chiusura-pubblico-dellufficio-legalizzazioni-7-dicembre-2026</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0100</pubDate>
       <description>L'ufficio legalizzazioni sarà chiuso per il pubblico il giorno 7 dicembre 2026</description>
+    </item>
+    <item>
+      <title>attività di prevenzione contro la criminalità organizzata a Mantova</title>
+      <link>https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/attivita-prevenzione-contro-criminalita-organizzata-mantova</link>
+      <guid isPermaLink="true">https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/attivita-prevenzione-contro-criminalita-organizzata-mantova</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0100</pubDate>
+      <description>Proseguono le attività di prevenzione amministrativa contro le infiltrazioni della criminalità organizzata nella provincia di Mantova: nuovo accesso ai cantieri del raddoppio ferroviario Piadena-Mantova. Nella giornata di ieri, martedì 30 novembre 2026, è stato effettuato un nuovo accesso ispettivo presso il cantiere della tratta ferroviaria Piadena-Mantova, nell'ambito dei lavori di raddoppio della linea ferroviaria Codogno-Cremona-Mantova. L’operazione, disposta dal Prefetto della provincia di Mantova Roberto Bolognesi, si inserisce a pieno nel quadro delle iniziative di prevenzione ammin...</description>
     </item>
     <item>
       <title>Festività natalizie e per i festeggiamenti di fine anno 2026</title>
