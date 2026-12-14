@@ -6,7 +6,14 @@
     <description>Feed RSS non ufficiale, generato automaticamente, delle notizie e dei comunicati stampa pubblicati sul sito della Prefettura di Mantova. Non è un servizio ufficiale della Prefettura.</description>
     <language>it-IT</language>
     <atom:link href="https://mbmichele.github.io/feed_prefettura_mn/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 14 Dec 2026 13:02:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:02:01 +0100</lastBuildDate>
+    <item>
+      <title>Firmato Protocollo di prevenzione illegalità negli esercizi pubblici</title>
+      <link>https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/firmato-protocollo-prevenzione-illegalita-negli-esercizi-pubblici</link>
+      <guid isPermaLink="true">https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/firmato-protocollo-prevenzione-illegalita-negli-esercizi-pubblici</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0100</pubDate>
+      <description>Sottoscritto in Prefettura un Protocollo d'intesa per la prevenzione delle illegalità negli esercizi pubblici Nella mattinata odierna, presso il Palazzo del Governo, il Prefetto della provincia di Mantova Roberto Bolognesi ha sottoscritto, unitamente al Presidente di Confcommercio Mantova Lamberto Manzoli ed al Presidente di Confesercenti Mantova Davide Guerra un “Protocollo d'intesa per la prevenzione delle illegalità e la promozione della sicurezza all’interno e nelle vicinanze degli esercizi pubblici”.</description>
+    </item>
     <item>
       <title>Il Prefetto  incontra il Comandante della PolStrada Lombardia</title>
       <link>https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/prefetto-incontra-comandante-polstrada-lombardia</link>
