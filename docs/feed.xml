@@ -6,7 +6,14 @@
     <description>Feed RSS non ufficiale, generato automaticamente, delle notizie e dei comunicati stampa pubblicati sul sito della Prefettura di Mantova. Non è un servizio ufficiale della Prefettura.</description>
     <language>it-IT</language>
     <atom:link href="https://mbmichele.github.io/feed_prefettura_mn/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 11:02:01 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:02:01 +0100</lastBuildDate>
+    <item>
+      <title>Chiusura al pubblico dell'ufficio legalizzazioni il 28 dicembre 2026</title>
+      <link>https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/chiusura-pubblico-dellufficio-legalizzazioni-28-dicembre-2026</link>
+      <guid isPermaLink="true">https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/chiusura-pubblico-dellufficio-legalizzazioni-28-dicembre-2026</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0100</pubDate>
+      <description>L'ufficio legalizzazioni sarà chiuso per il pubblico il giorno 28 dicembre 2026</description>
+    </item>
     <item>
       <title>Firmato Protocollo di prevenzione illegalità negli esercizi pubblici</title>
       <link>https://prefettura.interno.gov.it/it/prefetture/mantova/notizie/firmato-protocollo-prevenzione-illegalita-negli-esercizi-pubblici</link>
